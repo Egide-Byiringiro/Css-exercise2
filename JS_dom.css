@@ -1,0 +1,21 @@
+/* body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+form {
+    background-color: burlywood;
+    width: 300px;
+    height: 400px;
+    text-align: center;
+}
+
+.inputs{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    font-size: medium;
+    font-family: Arial, Helvetica, sans-serif;
+} */

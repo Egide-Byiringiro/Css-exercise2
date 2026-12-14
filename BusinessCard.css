@@ -1,0 +1,231 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.interecard {
+    width: 1296px;
+    height: 1884px;
+    background: #1C1C1C;
+}
+
+.midlepart {
+    width: 550px;
+    height: 868px;
+    position: relative;
+    top: 287px;
+    left: 318px;
+    background: #23252C;
+   border: 1px solid #35373b;
+    box-shadow: 0px 4px 4px 0px #00000040;
+
+}
+
+.innercard {
+    width: 318px;
+    height: 780px;
+    position: relative;
+    top: 44px;
+    left: 116px;
+
+    border: 1px solid #35373b;
+    border-radius: 10px;
+    box-shadow: 0px 4px 4px 0px #00000040;
+    overflow: hidden;
+}
+
+.photo {
+    width: 100%;
+    height: 317px;
+    overflow: hidden;
+    border-radius: 10px 10px 0 0;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.bottompart {
+    padding-top: 10px;
+    width: 100%;
+    height: 399px;
+    background: #1A1B21;
+}
+
+.footer {
+    width: 100%;
+    height: 62px;
+    background: #161619;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.footertext {
+    font-family: Inter, sans-serif;
+    font-weight: 700;
+    font-size: 9px;
+    color: #FFFFFFA6;
+    text-align: center;
+}
+
+
+.name {
+width: 178.06451416015625;
+height: 25.80645179748535;
+top: 382px;
+left: 186px;
+color: #FFFFFF;
+
+opacity: 1;
+font-family: 'Inter', sans-serif;
+font-weight: 700px;
+font-style: Bold;
+font-size: 25px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+
+
+}
+
+.frontendtext{
+width: 178.06451416015625;
+height: 14.193548202514648;
+top: 414px;
+left: 186px;
+color: #F3BF99;
+opacity: 1;
+font-family: 'Inter', sans-serif;
+font-weight: 400px;
+font-style: Regular;
+font-size: 12.8px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+
+
+}
+
+.laurawebsite{
+width: 228;
+height: 16;
+top: 437px;
+left: 161px;
+color: #F5F5F5;
+opacity: 1;
+font-family: 'Inter', sans-serif;
+font-weight: 400;
+font-size: 10.24px;
+line-height: 150%;
+letter-spacing: 0%;
+text-align: center;
+}
+
+.buttons {
+    padding-top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.emailbutton,
+.linkedinbutton {
+    width: 115px;
+    height: 34px;
+    position: static;
+    font-family: 'Inter', sans-serif;
+}
+
+.emailbutton {
+    background: #FFFFFF;
+    border: 1px solid #D1D5DB;
+    border-radius: 6px;
+    font-family: 'Inter', sans-serif;
+}
+
+.linkedinbutton {
+    background: #5093E2;
+    border: none;
+    border-radius: 6px;
+}
+
+.texts {
+
+    padding-left: 40px;
+    
+}
+
+.about{
+width: 243px;
+height: 21px;
+position: relative;
+top: 20px;
+color: #F5F5F5;
+opacity: 1;
+font-family: 'Inter', sans-serif;
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+line-height: 150%;
+letter-spacing: 0%;
+
+
+}
+.text1 {
+position: relative;
+top: 30px;
+width: 247px;
+height: 50px;
+opacity: 1px;
+font-style: normal;
+color: #DCDCDC;
+font-family: 'Inter', sans-serif;
+font-weight: 8px;
+font-size: 12px;
+letter-spacing: 0%;
+}
+
+.interest{
+position: relative;
+top: 65px;
+width: 243px;
+height: 21px;
+color: #F5F5F5;
+opacity: 1;
+font-family: 'Inter', sans-serif;
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+line-height: 150%;
+letter-spacing: 0%;
+}
+
+.text2{
+position: relative;
+top: 75px;
+width: 247px;
+height: 50px;
+opacity: 1;
+letter-spacing: 0px;
+color: #DCDCDC;
+font-family: 'Inter', sans-serif;
+font-weight: 8px;
+font-size: 12px;
+letter-spacing: 0%;
+
+
+}
+
+.adress{
+    display: flex;
+    flex-flow: column;
+    gap: 8px;
+}

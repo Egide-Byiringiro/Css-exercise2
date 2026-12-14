@@ -1,0 +1,186 @@
+
+
+.productdetails{
+width: 548.1512451171875px;
+height: 1259.751220703125px;
+background: #FFF7ED;
+opacity: 1;
+
+}
+
+
+.vantext{
+width: 144.51260375976562px;
+height: 41px;
+top: 36px;
+color: #000000;
+left: 26px;
+opacity: 1;
+font-family: 'Inter', sans-serif;
+font-weight: 900;
+font-style: Black;
+font-size: 25.35px;
+line-height: 40.27px;
+letter-spacing: 0%;
+vertical-align: middle;
+
+ 
+}
+.header{
+width: 548.1512451171875px;
+height: 111.62352752685547px;
+left: 0.06px;
+background: #FFF7ED;
+opacity: 1;
+
+}
+.footer{
+position: relative;
+width: 548.1512451171875px;
+height: 74.7479019165039px;
+top: 1185px;
+left: 0.06px;
+background: #252525;
+opacity: 1;
+
+
+}
+.footertext{
+position: relative;
+width: 335.8672180175781px;
+height: 23.919326782226562px;
+top: 25.68px;
+left: 106px;
+color: #AAAAAA;
+opacity: 1;
+font-family: 'Inter', sans-serif;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+line-height: 22.92px;
+letter-spacing: 0%;
+text-align: center;
+
+ 
+}
+
+.group-230 {
+    position: relative;
+    width: 85.71px;
+    height: 33.89px;
+    top: 556px;
+    left: 27.06px;
+    opacity: 1;
+    border-radius: 5px;
+}
+
+.group-204 {
+    position: relative;
+    width: 85.71px;
+    height: 33.89px;
+    opacity: 1;
+    border-radius: 5px;
+}
+
+.rectangle-140 {
+    position: absolute;
+    width: 85.71px;
+    height: 33.89px;
+    top: 0;
+    left: 0;
+    border-radius: 5px;
+    background: #E17654;
+}
+
+.simple {
+    position: absolute;
+    width: 58.8px;
+    height: 28.9px;
+    top: 0;
+    left: 13.45px;
+    margin: 0;
+    color: #FFEAD0;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 31.66px;
+    text-align: center;
+    z-index: 1;
+}
+
+.vanimage{
+width: 497.32269287109375px;
+height: 490.3462219238281px;
+top: 215.27px;
+left: 26.91px;
+opacity: 1;
+border-radius: 5px;
+
+}
+
+.modestetext{
+position: relative;
+width: 494.332763671875px;
+height: 34px;
+top: 80px;
+left: 26.91px;
+color: #161616;
+opacity: 1;
+font-family: 'Inter', sans-serif;
+font-weight: 700;
+font-style: Bold;
+font-size: 32px;
+line-height: 33.65px;
+letter-spacing: 0%;
+
+}
+
+.price{
+position: relative;
+width: 494.332763671875px;
+height: 45px;
+top: 85px;
+left: 26.91px;
+color: #161616;
+opacity: 1;
+font-family: 'Inter', sans-serif;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+line-height: 44.15px;
+letter-spacing: 0%;
+
+}
+
+.tex{
+position: relative;
+top: 90px;
+font-family: 'Inter', sans-serif;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;;
+line-height: 23.92px;
+letter-spacing: 0%;
+color: #161616;
+
+
+}
+
+.group225{
+width: 494.332763671875px;
+height: 49.831932067871094px;
+top: 1050.46px;
+left: 26.91px;
+opacity: 1;
+border-radius: 4.98px;
+ 
+}
+.group200{
+width: 494.332763671875px;
+height: 49.831932067871094px;
+top: 1050.46px;
+left: 26.91px;
+opacity: 1;
+border-radius: 4.98px;
+ 
+}
